@@ -134,3 +134,5 @@ The TypeScript version tells the compiler the request body and response shape, p
 | Union and utility types | `UserOutput|null`, `Partial<UserInput>`, route-key type | [Client/src/types.ts](Client/src/types.ts), [Client/src/CreateUser.tsx](Client/src/CreateUser.tsx) | Inspect declarations and run build |
 | No implicit `any` or bypass directives | Source scans contain no `any`, `ts-ignore`, or `ts-expect-error` | [server/src/](server/src/), [Client/src/](Client/src/) | Search source files after build |
 | CRUD integration | Existing create/list/read/update/delete behavior | [server/src/routes/userRoutes.ts](server/src/routes/userRoutes.ts), [Client/src/](Client/src/) | Perform all five UI operations |
+#   T y p e s c r i p t - c r u d  
+ 
